@@ -2,17 +2,17 @@
   "ticker": "ASND",
   "metrics": {
     "short_interest": 12.4,
-    "insider_buy_count": 7.0,
+    "insider_buy_count": 3.0,
     "insider_sell_count": 3.0,
-    "insider_net_shares": -20386.0,
-    "insider_buy_value": 681946.0,
+    "insider_net_shares": -21136.0,
+    "insider_buy_value": 514554.0,
     "insider_sell_value": 6150624.585600001,
-    "insider_sentiment": 10.0,
+    "insider_sentiment": 7.7,
     "price": 279.4800109863281,
     "stochastic_k": 99.0565,
     "stochastic_d": 92.7501,
     "williams_r": -0.9435,
-    "obv": 6910088.0,
+    "obv": 6910100.0,
     "cci_20": 140.6603,
     "mfi_14": 72.9725,
     "adx_14": 48.1062,
@@ -45,7 +45,7 @@
     "low_52w": 196.6300048828125,
     "pct_from_52w_high": 0.0,
     "pct_from_52w_low": 42.134976374990465,
-    "avg_volume_20": 720834.4,
-    "avg_volume_50": 750473.76
+    "avg_volume_20": 720835.0,
+    "avg_volume_50": 750474.0
   }
 }

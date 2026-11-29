@@ -13,15 +13,15 @@
     "stochastic_d": 19.3484,
     "williams_r": -83.6759,
     "obv": -1660.0,
-    "cci_20": -72.7731,
-    "mfi_14": 47.1572,
-    "adx_14": 45.1164,
+    "cci_20": -101.0477,
+    "mfi_14": 46.9297,
+    "adx_14": 45.3873,
     "volatility_annual": 86.895,
     "annual_return": -40.4,
     "sharpe_ratio": -0.511,
     "sortino_ratio": -0.433,
     "max_drawdown": -61.652,
     "return_1m": -41.647,
-    "beta": 0.68
+    "beta": 0.67
   }
 }

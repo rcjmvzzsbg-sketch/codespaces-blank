@@ -39,18 +39,18 @@
     "amortization": 176000000.0,
     "short_interest": 12.4,
     "insider_buy_count": 1.0,
-    "insider_sell_count": 34.0,
-    "insider_net_shares": -178173373.0,
+    "insider_sell_count": 30.0,
+    "insider_net_shares": -146305136.0,
     "insider_buy_value": 170750.0,
-    "insider_sell_value": 6293752119.932401,
+    "insider_sell_value": 5129366410.5449,
     "insider_sentiment": 0.0,
     "price": 41.189998626708984,
     "stochastic_k": 77.2174,
     "stochastic_d": 65.0435,
     "williams_r": -22.7826,
-    "obv": -68476257.0,
+    "obv": -68475500.0,
     "cci_20": 85.5587,
-    "mfi_14": 66.1167,
+    "mfi_14": 66.1169,
     "adx_14": 39.5917,
     "volatility_annual": 47.918,
     "annual_return": 0.493,
@@ -126,7 +126,7 @@
     "low_52w": 31.639999389648438,
     "pct_from_52w_high": -17.60352621782051,
     "pct_from_52w_low": 30.183310433896505,
-    "avg_volume_20": 12308442.15,
-    "avg_volume_50": 10514926.86
+    "avg_volume_20": 12308480.0,
+    "avg_volume_50": 10514942.0
   }
 }
