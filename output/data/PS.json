@@ -31,23 +31,18 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 50.0,
-    "price": 33.349998474121094,
-    "stochastic_k": 14.6797,
-    "stochastic_d": 8.7614,
-    "williams_r": -85.3203,
+    "price": NaN,
     "obv": 3864300.0,
-    "cci_20": -116.0277,
-    "mfi_14": 30.2079,
-    "adx_14": 27.1423,
+    "mfi_14": 21.9858,
     "volatility_annual": 100.244,
     "annual_return": 74.894,
     "sharpe_ratio": 0.707,
     "sortino_ratio": 1.38,
     "max_drawdown": -47.197,
-    "return_1m": -32.146,
     "beta": 1.855,
-    "market_cap": 0.0,
+    "market_cap": NaN,
     "net_debt": -55397767.0,
-    "enterprise_value": -55397767.0
+    "enterprise_value": NaN,
+    "shareholder_yield": NaN
   }
 }
