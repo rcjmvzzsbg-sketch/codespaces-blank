@@ -2,6 +2,20 @@
   "ticker": "ROKU",
   "metrics": {
     "short_interest": 12.4,
-    "price": 160.52000427246094
+    "price": 160.52000427246094,
+    "stochastic_k": 67.3448,
+    "stochastic_d": 76.8445,
+    "williams_r": -32.6552,
+    "obv": 11890200.0,
+    "cci_20": 115.8035,
+    "mfi_14": 51.6475,
+    "adx_14": 40.8165,
+    "volatility_annual": 14.88,
+    "annual_return": 40.064,
+    "sharpe_ratio": 2.424,
+    "sortino_ratio": 5.046,
+    "max_drawdown": -5.32,
+    "return_1m": 5.018,
+    "beta": 0.27
   }
 }
