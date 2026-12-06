@@ -4,9 +4,9 @@
     "stochastic_k": 85.2413,
     "stochastic_d": 90.3463,
     "williams_r": -14.7587,
-    "obv": 517871.0,
+    "obv": 519800.0,
     "cci_20": 164.6876,
-    "mfi_14": 63.1277,
+    "mfi_14": 63.1421,
     "adx_14": 13.7302,
     "volatility_annual": 133.496,
     "annual_return": 42.745,
@@ -30,6 +30,10 @@
     "roa_ttm": -10.8383,
     "free_cash_flow_ttm": -272413000.0,
     "fcf_margin_ttm": -19.0773,
+    "accounts_payable": 61367000.0,
+    "long_term_debt": 341275000.0,
+    "total_debt": 341275000.0,
+    "deferred_revenue": 3303000.0,
     "shareholder_equity": 626941000.0,
     "retained_earnings": -2187354000.0,
     "shares_outstanding": 23221744.0,
@@ -67,10 +71,6 @@
     "intangibles": 7091000.0,
     "total_liabilities": 807448000.0,
     "current_liabilities": 454244000.0,
-    "accounts_payable": 61367000.0,
-    "long_term_debt": 341275000.0,
-    "total_debt": 341275000.0,
-    "deferred_revenue": 3303000.0,
     "roe": -47.83296194222891,
     "gross_margin": 99.34964727781528,
     "net_margin": -30.079622037910987,
@@ -131,7 +131,7 @@
     "low_52w": 379.1000061035156,
     "pct_from_52w_high": -24.713436086930063,
     "pct_from_52w_low": 19.71775225442467,
-    "avg_volume_20": 432068.55,
-    "avg_volume_50": 435341.42
+    "avg_volume_20": 432165.0,
+    "avg_volume_50": 435380.0
   }
 }
