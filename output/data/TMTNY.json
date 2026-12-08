@@ -5,7 +5,7 @@
     "stochastic_d": 48.9525,
     "williams_r": -53.6458,
     "obv": -2775379.0,
-    "cci_20": 1.8048,
+    "cci_20": 1.8049,
     "mfi_14": 12.9894,
     "adx_14": 13.5034,
     "volatility_annual": 84.183,
@@ -22,6 +22,6 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 50.0,
-    "price": 27.190000534057617
+    "price": 27.111696243286133
   }
 }
