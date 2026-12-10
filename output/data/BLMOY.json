@@ -1,20 +1,20 @@
 {
   "ticker": "BLMOY",
   "metrics": {
-    "stochastic_k": 100.0,
-    "stochastic_d": 93.2099,
-    "williams_r": -0.0,
-    "obv": -11544.0,
-    "cci_20": 119.8088,
-    "mfi_14": 54.22,
-    "adx_14": 16.7189,
-    "volatility_annual": 52.279,
-    "annual_return": 3.251,
-    "sharpe_ratio": -0.014,
-    "sortino_ratio": -0.016,
+    "stochastic_k": 63.9535,
+    "stochastic_d": 87.9845,
+    "williams_r": -36.0465,
+    "obv": -12880.0,
+    "cci_20": -11.1455,
+    "mfi_14": 50.9956,
+    "adx_14": 17.5609,
+    "volatility_annual": 52.284,
+    "annual_return": -1.175,
+    "sharpe_ratio": -0.099,
+    "sortino_ratio": -0.114,
     "max_drawdown": -32.784,
-    "return_1m": 6.765,
-    "beta": 0.915,
+    "return_1m": 3.255,
+    "beta": 0.907,
     "short_interest": 12.4,
     "insider_buy_count": 0.0,
     "insider_sell_count": 0.0,
@@ -22,6 +22,6 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 50.0,
-    "price": 9.430000305175781
+    "price": 9.119999885559082
   }
 }
