@@ -41,10 +41,10 @@
     "avg_volume_50": 3992766.0,
     "short_interest": 12.4,
     "insider_buy_count": 0.0,
-    "insider_sell_count": 59.0,
-    "insider_net_shares": -457851.0,
+    "insider_sell_count": 51.0,
+    "insider_net_shares": -440285.0,
     "insider_buy_value": 0.0,
-    "insider_sell_value": 44586284.70999999,
+    "insider_sell_value": 42946090.69,
     "insider_sentiment": 0.0,
     "price": 101.30000305175781
   }

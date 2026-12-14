@@ -140,10 +140,10 @@
     "amortization": 725700000.0,
     "short_interest": 12.4,
     "insider_buy_count": 0.0,
-    "insider_sell_count": 38.0,
-    "insider_net_shares": -68980.0,
+    "insider_sell_count": 37.0,
+    "insider_net_shares": -64559.0,
     "insider_buy_value": 0.0,
-    "insider_sell_value": 16418318.36,
+    "insider_sell_value": 15467803.36,
     "insider_sentiment": 0.0,
     "price": 231.9600067138672
   }

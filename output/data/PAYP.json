@@ -8,6 +8,13 @@
     "cci_20": 16.9946,
     "mfi_14": 55.9625,
     "adx_14": 30.224,
+    "volatility_annual": 72.378,
+    "annual_return": -34.104,
+    "sharpe_ratio": -0.526,
+    "sortino_ratio": -0.909,
+    "max_drawdown": -52.484,
+    "return_1m": -6.488,
+    "beta": 1.694,
     "short_interest": 12.4,
     "insider_buy_count": 0.0,
     "insider_sell_count": 0.0,
@@ -15,13 +22,6 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 50.0,
-    "price": 13.260000228881836,
-    "volatility_annual": 72.378,
-    "annual_return": -34.104,
-    "sharpe_ratio": -0.526,
-    "sortino_ratio": -0.909,
-    "max_drawdown": -52.484,
-    "return_1m": -6.488,
-    "beta": 1.694
+    "price": 13.260000228881836
   }
 }
