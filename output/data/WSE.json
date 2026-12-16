@@ -1,12 +1,6 @@
 {
   "ticker": "WSE",
   "metrics": {
-    "volatility_annual": 42.687,
-    "annual_return": -36.521,
-    "sharpe_ratio": -0.949,
-    "sortino_ratio": -1.367,
-    "max_drawdown": -26.606,
-    "beta": 0.589,
     "revenue": 1893600000.0,
     "operating_expenses": 1912100000.0,
     "operating_income": 590700000.0,
@@ -40,7 +34,21 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 2543523.6799999997,
     "insider_sentiment": 0.0,
-    "price": NaN,
+    "price": 11.880000114440918,
+    "stochastic_k": 72.6191,
+    "stochastic_d": 61.5801,
+    "williams_r": -27.3809,
+    "obv": 13990693.0,
+    "cci_20": 54.4847,
+    "mfi_14": 62.2744,
+    "adx_14": 16.6582,
+    "volatility_annual": 42.556,
+    "annual_return": -34.965,
+    "sharpe_ratio": -0.916,
+    "sortino_ratio": -1.322,
+    "max_drawdown": -26.606,
+    "return_1m": 4.577,
+    "beta": 0.605,
     "revenue_ttm": 1893600000.0,
     "net_income_ttm": 498700000.0,
     "operating_income_ttm": 590700000.0,
@@ -61,10 +69,8 @@
     "operating_margin": 31.194550063371356,
     "effective_tax_rate": 24.485160508782556,
     "ebitda": 605100000.0,
-    "pe_ratio": NaN,
+    "pe_ratio": 0.2453025008143902,
     "fcf_margin": 397.88234051542037,
-    "cash_conversion": 1510.7880489272106,
-    "obv": 13977000.0,
-    "mfi_14": 68.3881
+    "cash_conversion": 1510.7880489272106
   }
 }
