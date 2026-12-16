@@ -1,19 +1,11 @@
 {
   "ticker": "TMTNY",
   "metrics": {
-    "stochastic_k": 24.3045,
-    "stochastic_d": 27.9954,
-    "williams_r": -75.6955,
-    "obv": -2783595.0,
-    "cci_20": -86.6766,
-    "mfi_14": 11.5899,
-    "adx_14": 11.8681,
     "volatility_annual": 83.125,
     "annual_return": -14.359,
     "sharpe_ratio": -0.221,
     "sortino_ratio": -0.293,
     "max_drawdown": -33.876,
-    "return_1m": -5.977,
     "beta": 1.348,
     "short_interest": 12.4,
     "insider_buy_count": 0.0,
@@ -22,6 +14,8 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 50.0,
-    "price": 26.03499984741211
+    "price": NaN,
+    "obv": -2783595.0,
+    "mfi_14": 11.906
   }
 }

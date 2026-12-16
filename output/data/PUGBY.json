@@ -1,13 +1,6 @@
 {
   "ticker": "PUGBY",
   "metrics": {
-    "stochastic_k": 67.1168,
-    "stochastic_d": 79.4612,
-    "williams_r": -32.8832,
-    "obv": 719761.0,
-    "cci_20": 40.5731,
-    "mfi_14": 99.2709,
-    "adx_14": 46.4579,
     "volatility_annual": 43.321,
     "annual_return": 15.996,
     "sharpe_ratio": 0.277,
@@ -40,6 +33,13 @@
     "pct_from_52w_high": -3.6596301618588956,
     "pct_from_52w_low": 43.79782482956107,
     "avg_volume_20": 7832.05,
-    "avg_volume_50": 3812.4
+    "avg_volume_50": 3812.4,
+    "stochastic_k": 67.1168,
+    "stochastic_d": 79.4612,
+    "williams_r": -32.8832,
+    "obv": 719761.0,
+    "cci_20": 40.5731,
+    "mfi_14": 99.2709,
+    "adx_14": 46.4579
   }
 }
