@@ -1,20 +1,20 @@
 {
   "ticker": "PAYP",
   "metrics": {
-    "stochastic_k": 93.5028,
-    "stochastic_d": 78.2982,
-    "williams_r": -6.4972,
-    "obv": 8130235.0,
-    "cci_20": 161.5434,
-    "mfi_14": 49.894,
-    "adx_14": 27.0977,
-    "volatility_annual": 71.843,
-    "annual_return": -27.184,
-    "sharpe_ratio": -0.434,
-    "sortino_ratio": -0.744,
+    "stochastic_k": 98.2456,
+    "stochastic_d": 89.8109,
+    "williams_r": -1.7544,
+    "obv": 8703468.0,
+    "cci_20": 221.1564,
+    "mfi_14": 57.7199,
+    "adx_14": 26.9453,
+    "volatility_annual": 71.827,
+    "annual_return": -23.166,
+    "sharpe_ratio": -0.378,
+    "sortino_ratio": -0.648,
     "max_drawdown": -52.484,
-    "return_1m": 11.92,
-    "beta": 1.655,
+    "return_1m": 14.717,
+    "beta": 1.67,
     "short_interest": 12.4,
     "insider_buy_count": 0.0,
     "insider_sell_count": 0.0,
@@ -22,6 +22,6 @@
     "insider_buy_value": 0.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 50.0,
-    "price": 14.225000381469727
+    "price": 14.8100004196167
   }
 }
