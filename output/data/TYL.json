@@ -1,6 +1,13 @@
 {
   "ticker": "TYL",
   "metrics": {
+    "stochastic_k": 48.2191,
+    "stochastic_d": 44.2637,
+    "williams_r": -51.7809,
+    "obv": 3729000.0,
+    "cci_20": -43.607,
+    "mfi_14": 34.8651,
+    "adx_14": 21.8567,
     "revenue": 647566000.0,
     "cost_of_revenue": 329357000.0,
     "gross_profit": 318209000.0,
@@ -46,13 +53,6 @@
     "insider_sell_value": 39207923.990125,
     "insider_sentiment": 0.0,
     "price": 409.25,
-    "stochastic_k": 48.2191,
-    "stochastic_d": 44.2637,
-    "williams_r": -51.7809,
-    "obv": 3728940.0,
-    "cci_20": -43.607,
-    "mfi_14": 34.8647,
-    "adx_14": 21.8567,
     "volatility_annual": 33.378,
     "annual_return": -5.156,
     "sharpe_ratio": -0.274,
@@ -137,7 +137,7 @@
     "low_52w": 275.2699890136719,
     "pct_from_52w_high": -11.287177338403097,
     "pct_from_52w_low": 48.672218670257486,
-    "avg_volume_20": 635357.0,
-    "avg_volume_50": 737174.8
+    "avg_volume_20": 635360.0,
+    "avg_volume_50": 737176.0
   }
 }

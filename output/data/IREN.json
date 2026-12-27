@@ -1,6 +1,13 @@
 {
   "ticker": "IREN",
   "metrics": {
+    "stochastic_k": 72.0842,
+    "stochastic_d": 42.7239,
+    "williams_r": -27.9158,
+    "obv": -530267300.0,
+    "cci_20": -18.4584,
+    "mfi_14": 52.9607,
+    "adx_14": 13.8116,
     "revenue": 200000000.0,
     "cost_of_revenue": 46000000.0,
     "rd_expense": 7000000.0,
@@ -43,13 +50,6 @@
     "insider_sell_value": 434314.56,
     "insider_sentiment": 0.0,
     "price": 13.739999771118164,
-    "stochastic_k": 72.0842,
-    "stochastic_d": 42.7239,
-    "williams_r": -27.9158,
-    "obv": -531666102.0,
-    "cci_20": -18.4584,
-    "mfi_14": 52.9455,
-    "adx_14": 13.8116,
     "volatility_annual": 118.546,
     "annual_return": -2.818,
     "sharpe_ratio": -0.058,
@@ -119,7 +119,7 @@
     "low_52w": 11.539999961853027,
     "pct_from_52w_high": -79.74646150821802,
     "pct_from_52w_low": 19.06412319356605,
-    "avg_volume_20": 74290299.9,
-    "avg_volume_50": 76451977.96
+    "avg_volume_20": 74360240.0,
+    "avg_volume_50": 76479954.0
   }
 }

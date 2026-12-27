@@ -46,9 +46,9 @@
     "stochastic_k": 98.9718,
     "stochastic_d": 98.3653,
     "williams_r": -1.0282,
-    "obv": 54039731.0,
+    "obv": 54076900.0,
     "cci_20": 157.9406,
-    "mfi_14": 69.7395,
+    "mfi_14": 69.764,
     "adx_14": 18.4715,
     "volatility_annual": 66.951,
     "annual_return": 66.325,
@@ -127,7 +127,7 @@
     "low_52w": 43.810001373291016,
     "pct_from_52w_high": 0.0,
     "pct_from_52w_low": 225.99863694889012,
-    "avg_volume_20": 4922011.55,
-    "avg_volume_50": 3767512.62
+    "avg_volume_20": 4923870.0,
+    "avg_volume_50": 3768256.0
   }
 }

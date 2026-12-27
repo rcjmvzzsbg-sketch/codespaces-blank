@@ -1,6 +1,13 @@
 {
   "ticker": "TLN",
   "metrics": {
+    "stochastic_k": 94.7835,
+    "stochastic_d": 96.0024,
+    "williams_r": -5.2165,
+    "obv": 82494900.0,
+    "cci_20": 183.2308,
+    "mfi_14": 68.7208,
+    "adx_14": 17.5354,
     "operating_income": 255000000.0,
     "net_income": 138000000.0,
     "pretax_income": 195000000.0,
@@ -40,15 +47,6 @@
     "insider_sell_value": 41112327.10419999,
     "insider_sentiment": 0.0,
     "price": 439.32000732421875,
-    "revenue": 1663000000.0,
-    "rd_expense": 1000000.0,
-    "stochastic_k": 94.7835,
-    "stochastic_d": 96.0024,
-    "williams_r": -5.2165,
-    "obv": 82494367.0,
-    "cci_20": 183.2308,
-    "mfi_14": 68.7194,
-    "adx_14": 17.5354,
     "volatility_annual": 51.418,
     "annual_return": 88.332,
     "sharpe_ratio": 1.64,
@@ -57,6 +55,8 @@
     "return_1y": 14.532,
     "return_1m": 24.945,
     "beta": 1.483,
+    "revenue": 1663000000.0,
+    "rd_expense": 1000000.0,
     "revenue_ttm": 4883000000.0,
     "net_income_ttm": -254000000.0,
     "operating_income_ttm": 80000000.0,
@@ -128,7 +128,7 @@
     "low_52w": 282.1499938964844,
     "pct_from_52w_high": 0.0,
     "pct_from_52w_low": 55.70441851060155,
-    "avg_volume_20": 906818.35,
-    "avg_volume_50": 1024627.34
+    "avg_volume_20": 906845.0,
+    "avg_volume_50": 1024638.0
   }
 }

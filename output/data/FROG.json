@@ -1,13 +1,6 @@
 {
   "ticker": "FROG",
   "metrics": {
-    "stochastic_k": 70.6866,
-    "stochastic_d": 68.2071,
-    "williams_r": -29.3134,
-    "obv": 63415549.0,
-    "cci_20": 63.1766,
-    "mfi_14": 29.4911,
-    "adx_14": 10.4298,
     "revenue": 179170000.0,
     "cost_of_revenue": 36518000.0,
     "gross_profit": 142652000.0,
@@ -50,6 +43,13 @@
     "insider_sell_value": 152627496.95999998,
     "insider_sentiment": 0.0,
     "price": 117.45999908447266,
+    "stochastic_k": 70.6866,
+    "stochastic_d": 68.2071,
+    "williams_r": -29.3134,
+    "obv": 63415600.0,
+    "cci_20": 63.1286,
+    "mfi_14": 29.4912,
+    "adx_14": 10.4298,
     "volatility_annual": 61.025,
     "annual_return": 31.218,
     "sharpe_ratio": 0.446,
@@ -126,13 +126,13 @@
     "macd_hist": 0.22481564042651758,
     "roc_20": 12.026705573547481,
     "roc_60": 21.042866834596154,
-    "atr_14": 6.723214285714286,
+    "atr_14": 6.72392817905971,
     "bollinger_pct": 65.23192111190338,
     "high_52w": 120.80000305175781,
     "low_52w": 34.75,
     "pct_from_52w_high": -2.7649038765786282,
     "pct_from_52w_low": 238.01438585459755,
-    "avg_volume_20": 2912442.45,
-    "avg_volume_50": 2582104.98
+    "avg_volume_20": 2912445.0,
+    "avg_volume_50": 2582106.0
   }
 }
