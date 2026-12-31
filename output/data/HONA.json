@@ -1,13 +1,13 @@
 {
   "ticker": "HONA",
   "metrics": {
-    "volatility_annual": 74.873,
-    "annual_return": -25.824,
-    "sharpe_ratio": -0.398,
-    "sortino_ratio": -0.587,
+    "volatility_annual": 74.655,
+    "annual_return": -28.449,
+    "sharpe_ratio": -0.435,
+    "sortino_ratio": -0.643,
     "max_drawdown": -44.586,
-    "return_1m": -0.609,
-    "beta": 1.051,
+    "return_1m": -0.42,
+    "beta": 1.057,
     "debt_to_equity": 0.0010715561376354328,
     "current_ratio": 1.2756575946480158,
     "market_cap": 0.0,
@@ -18,13 +18,13 @@
     "net_debt": -204000000.0,
     "working_capital": 1813000000.0,
     "enterprise_value": -204000000.0,
-    "stochastic_k": 66.2368,
-    "stochastic_d": 81.907,
-    "williams_r": -33.7632,
-    "obv": -40466220.0,
-    "cci_20": 56.6131,
-    "mfi_14": 48.7635,
-    "adx_14": 21.448,
+    "stochastic_k": 45.6624,
+    "stochastic_d": 66.9989,
+    "williams_r": -54.3376,
+    "obv": -42182577.0,
+    "cci_20": -23.1084,
+    "mfi_14": 50.433,
+    "adx_14": 20.4668,
     "revenue": 4644000000.0,
     "cost_of_revenue": 2929000000.0,
     "rd_expense": 216000000.0,
@@ -61,6 +61,6 @@
     "insider_buy_value": 998400.0,
     "insider_sell_value": 0.0,
     "insider_sentiment": 100.0,
-    "price": 169.61000061035156
+    "price": 166.10000610351562
   }
 }
